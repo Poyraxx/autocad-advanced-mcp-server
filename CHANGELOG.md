@@ -14,4 +14,4 @@ All notable changes to AutoCAD MCP Server are documented here. The format follow
 - Full-access tools: `run_command`, `eval_lisp` (AutoLISP / Visual LISP with results and errors returned) and `execute_python` (whole ActiveX object model).
 - stdio, Streamable HTTP and SSE transports.
 
-[0.1.0]: https://github.com/Poyraxx/autocad-advanced-mcp-server/releases/tag/v0.1.0
+[0.1.0]: https://github.com/Poyraxx/autocad-advanced-mcp-server/commits/main
