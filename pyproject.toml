@@ -1,0 +1,22 @@
+[project]
+name = "autocad-advanced-mcp-server"
+version = "0.1.0"
+description = "MCP server that controls a running AutoCAD on Windows through COM automation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]",
+    "pywin32",
+    "pillow",
+    "uvicorn",
+]
+
+[project.scripts]
+autocad-mcp = "autocad_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["autocad_mcp"]
