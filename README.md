@@ -70,3 +70,11 @@ The default transport is stdio. For HTTP clients:
 - `run_command` sends text exactly like typing. Use `_.` prefixed command names (`_.LINE`, `_.ZOOM`) so they work in every AutoCAD language.
 - `execute_python` and `eval_lisp` run arbitrary code inside your AutoCAD session. Only connect agents you trust.
 - AutoCAD 2027 also ships Autodesk's own MCP server (`AutoCAD-MCP-Server-2027.bundle`). It serves the built-in Autodesk Assistant. This project is independent of it.
+
+## Contributing
+
+Bug reports, ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately as described in [SECURITY.md](SECURITY.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE) © 2026 Poyraxx
